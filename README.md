@@ -17,3 +17,6 @@ Hero (violin photo) · New single banner (Love Wind) · About · Quotes · Music
 - Done: booking email spearheartmusic@gmail.com, photo credit Laura Iikkanen, direct YouTube links, GQ South Africa press card and quote credit.
 - Live on GitHub Pages as a concept; still noindex.
 - Still to do: when SpearHeart gives the domain details, point spearheartmusic.com here, then remove the noindex meta and robots.txt.
+
+## Logo
+`img/logo.svg` is a redraw of the small heart-and-harp icon on spearheartmusic.com (no original logo file was found in mail or Drive). It is used in the header, on the booking card and as the browser-tab icon (`favicon-32.png`, `apple-touch-icon.png`). If SpearHeart sends his original logo file, swap it in at these paths.
