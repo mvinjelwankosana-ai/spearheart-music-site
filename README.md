@@ -13,9 +13,7 @@ Hero (violin photo) · New single banner (Love Wind) · About · Quotes · Music
 - Photos: Laura Iikkanen, from the SpearHeart Google Drive folder (violin hero, rooftop violin set, Sound Journey harp).
 - Press links taken from the media tour report; click each once before launch.
 
-## Still to confirm before launch
-- Booking email or number (button currently opens Instagram).
-- Photo credit wording for Laura Iikkanen.
-- Direct YouTube links for each video (cards currently open the channel).
-- Whether the three short quotes from his interview answers can be used publicly.
-- Remove `<meta name="robots" content="noindex, nofollow">` and `robots.txt` when going live, then point spearheartmusic.com at the site.
+## Status (15 Dec 2026)
+- Done: booking email spearheartmusic@gmail.com, photo credit Laura Iikkanen, direct YouTube links, GQ South Africa press card and quote credit.
+- Live on GitHub Pages as a concept; still noindex.
+- Still to do: when SpearHeart gives the domain details, point spearheartmusic.com here, then remove the noindex meta and robots.txt.
