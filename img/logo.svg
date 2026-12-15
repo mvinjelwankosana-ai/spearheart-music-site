@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="SpearHeart">
+  <defs>
+    <linearGradient id="sh-g" gradientUnits="userSpaceOnUse" x1="8" y1="10" x2="92" y2="92">
+      <stop offset="0" stop-color="#ecdaf8"/>
+      <stop offset=".45" stop-color="#b466d9"/>
+      <stop offset="1" stop-color="#6a1f8c"/>
+    </linearGradient>
+    <clipPath id="sh-in">
+      <path d="M50 81 C27 64 16 49 16 34 C17 21 36 17 50 33 C62 19 77 22 80 34 C83 48 73 63 50 81Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#sh-in)">
+    <rect width="100" height="100" fill="#5a1d78" fill-opacity=".38"/>
+    <rect x="37" y="8" width="6" height="90" rx="3" fill="url(#sh-g)"/>
+    <g stroke="#f6ecfc" stroke-width="2.2" stroke-linecap="round">
+      <line x1="49" y1="0" x2="49" y2="100"/>
+      <line x1="56" y1="0" x2="56" y2="100"/>
+      <line x1="63" y1="0" x2="63" y2="100"/>
+      <line x1="70" y1="0" x2="70" y2="100"/>
+      <line x1="77" y1="0" x2="77" y2="100"/>
+    </g>
+  </g>
+  <path fill="url(#sh-g)" fill-rule="evenodd" d="M50 92 C18 70 7 51 10 31 C13 12 36 8 50 24 C63 6 88 10 92 30 C96 50 82 70 50 92Z M50 81 C73 63 83 48 80 34 C77 22 62 19 50 33 C36 17 17 21 16 34 C16 49 27 64 50 81Z"/>
+  <path d="M14 30 C6 26 5 14 13 11 C20 9 23 18 17 20 C14 21 12 18 14 16" fill="none" stroke="url(#sh-g)" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M27 69 C22 71 21 77 26 78 C30 79 31 74 28 73" fill="none" stroke="url(#sh-g)" stroke-width="3.4" stroke-linecap="round"/>
+</svg>
